@@ -2,34 +2,36 @@ class Solution {
 public:
     int coinChange(vector<int>& coins, int amount) {
         int n=coins.size();
-        vector<vector<int>>dp(n,vector<int>(amount+1,0));
+        vector<int>prev(amount+1,0);
 
         for(int a=0; a<=amount; a++)
         {
             if(a % coins[0] == 0)
             {
-                dp[0][a]=a / coins[0];
+                prev[a]=a / coins[0];
             }
             else
             {
-                dp[0][a]=1e9;
+                prev[a]=1e9;
             }
         }
 
         for(int i=1; i<n; i++)
         {
+            vector<int>curr(amount+1,0);
             for(int a=0; a<=amount; a++)
             {
-                int notPick=dp[i-1][a];
+                int notPick=prev[a];
                 int pick=1e9;
-                if(coins[i]<=a) pick=1+dp[i][a-coins[i]];
+                if(coins[i]<=a) pick=1+curr[a-coins[i]];
 
-                dp[i][a]=min(pick,notPick);
+                curr[a]=min(pick,notPick);
             }
+            prev=curr;
         }
 
-        if(dp[n-1][amount]==1e9) return -1;
+        if(prev[amount]==1e9) return -1;
         
-        return dp[n-1][amount];
+        return prev[amount];
     }
 };
