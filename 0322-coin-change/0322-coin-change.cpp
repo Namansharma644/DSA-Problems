@@ -1,34 +1,35 @@
 class Solution {
 public:
-    int helper(int i,int amount,vector<int>&coins,vector<vector<int>>&dp)
-    {
-        if(i==0)
-        {
-            if(amount % coins[0]==0)
-               return amount / coins[0];
-            return 1e9;
-        }
-
-        if(dp[i][amount]!=-1) return dp[i][amount];
-
-        if(coins[i]>amount)
-        {
-            return dp[i][amount]=helper(i-1,amount,coins,dp);
-        }
-
-        int pick=1e9;
-      
-        if(coins[i]<=amount) pick=1+helper(i,amount-coins[i],coins,dp);
-        int notPick=helper(i-1,amount,coins,dp);
-
-        return dp[i][amount]=min(pick,notPick);
-    }
     int coinChange(vector<int>& coins, int amount) {
         int n=coins.size();
-        vector<vector<int>>dp(n,vector<int>(amount+1,-1));
-        int ans=helper(n-1,amount,coins,dp);
+        vector<vector<int>>dp(n,vector<int>(amount+1,0));
 
-        if(ans>=1e9) return -1;
-        return ans;
+        for(int a=0; a<=amount; a++)
+        {
+            if(a % coins[0] == 0)
+            {
+                dp[0][a]=a / coins[0];
+            }
+            else
+            {
+                dp[0][a]=1e9;
+            }
+        }
+
+        for(int i=1; i<n; i++)
+        {
+            for(int a=0; a<=amount; a++)
+            {
+                int notPick=dp[i-1][a];
+                int pick=1e9;
+                if(coins[i]<=a) pick=1+dp[i][a-coins[i]];
+
+                dp[i][a]=min(pick,notPick);
+            }
+        }
+
+        if(dp[n-1][amount]==1e9) return -1;
+        
+        return dp[n-1][amount];
     }
 };
