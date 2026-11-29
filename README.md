@@ -48,6 +48,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0239-sliding-window-maximum](https://github.com/Namansharma644/https-github.com-Namansharma644-DSA/tree/master/0239-sliding-window-maximum) |
 | [0240-search-a-2d-matrix-ii](https://github.com/Namansharma644/https-github.com-Namansharma644-DSA/tree/master/0240-search-a-2d-matrix-ii) |
 | [0283-move-zeroes](https://github.com/Namansharma644/https-github.com-Namansharma644-DSA/tree/master/0283-move-zeroes) |
+| [0322-coin-change](https://github.com/Namansharma644/https-github.com-Namansharma644-DSA/tree/master/0322-coin-change) |
 | [0347-top-k-frequent-elements](https://github.com/Namansharma644/https-github.com-Namansharma644-DSA/tree/master/0347-top-k-frequent-elements) |
 | [0410-split-array-largest-sum](https://github.com/Namansharma644/https-github.com-Namansharma644-DSA/tree/master/0410-split-array-largest-sum) |
 | [0416-partition-equal-subset-sum](https://github.com/Namansharma644/https-github.com-Namansharma644-DSA/tree/master/0416-partition-equal-subset-sum) |
@@ -238,6 +239,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Namansharma644/https-github.com-Namansharma644-DSA/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0152-maximum-product-subarray](https://github.com/Namansharma644/https-github.com-Namansharma644-DSA/tree/master/0152-maximum-product-subarray) |
 | [0198-house-robber](https://github.com/Namansharma644/https-github.com-Namansharma644-DSA/tree/master/0198-house-robber) |
+| [0322-coin-change](https://github.com/Namansharma644/https-github.com-Namansharma644-DSA/tree/master/0322-coin-change) |
 | [0410-split-array-largest-sum](https://github.com/Namansharma644/https-github.com-Namansharma644-DSA/tree/master/0410-split-array-largest-sum) |
 | [0416-partition-equal-subset-sum](https://github.com/Namansharma644/https-github.com-Namansharma644-DSA/tree/master/0416-partition-equal-subset-sum) |
 | [0435-non-overlapping-intervals](https://github.com/Namansharma644/https-github.com-Namansharma644-DSA/tree/master/0435-non-overlapping-intervals) |
@@ -731,6 +733,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0200-number-of-islands](https://github.com/Namansharma644/https-github.com-Namansharma644-DSA/tree/master/0200-number-of-islands) |
 | [0207-course-schedule](https://github.com/Namansharma644/https-github.com-Namansharma644-DSA/tree/master/0207-course-schedule) |
 | [0210-course-schedule-ii](https://github.com/Namansharma644/https-github.com-Namansharma644-DSA/tree/master/0210-course-schedule-ii) |
+| [0322-coin-change](https://github.com/Namansharma644/https-github.com-Namansharma644-DSA/tree/master/0322-coin-change) |
 | [0547-number-of-provinces](https://github.com/Namansharma644/https-github.com-Namansharma644-DSA/tree/master/0547-number-of-provinces) |
 | [0662-maximum-width-of-binary-tree](https://github.com/Namansharma644/https-github.com-Namansharma644-DSA/tree/master/0662-maximum-width-of-binary-tree) |
 | [0721-accounts-merge](https://github.com/Namansharma644/https-github.com-Namansharma644-DSA/tree/master/0721-accounts-merge) |
@@ -907,9 +910,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Knapsack Problem
 |  |
 | ------- |
+| [0322-coin-change](https://github.com/Namansharma644/https-github.com-Namansharma644-DSA/tree/master/0322-coin-change) |
 | [0416-partition-equal-subset-sum](https://github.com/Namansharma644/https-github.com-Namansharma644-DSA/tree/master/0416-partition-equal-subset-sum) |
 ## 0-1 Knapsack
 |  |
 | ------- |
 | [0416-partition-equal-subset-sum](https://github.com/Namansharma644/https-github.com-Namansharma644-DSA/tree/master/0416-partition-equal-subset-sum) |
+## Complete Knapsack
+|  |
+| ------- |
+| [0322-coin-change](https://github.com/Namansharma644/https-github.com-Namansharma644-DSA/tree/master/0322-coin-change) |
 <!---LeetCode Topics End-->
