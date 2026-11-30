@@ -56,6 +56,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/Namansharma644/https-github.com-Namansharma644-DSA/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0485-max-consecutive-ones](https://github.com/Namansharma644/https-github.com-Namansharma644-DSA/tree/master/0485-max-consecutive-ones) |
 | [0493-reverse-pairs](https://github.com/Namansharma644/https-github.com-Namansharma644-DSA/tree/master/0493-reverse-pairs) |
+| [0494-target-sum](https://github.com/Namansharma644/https-github.com-Namansharma644-DSA/tree/master/0494-target-sum) |
 | [0496-next-greater-element-i](https://github.com/Namansharma644/https-github.com-Namansharma644-DSA/tree/master/0496-next-greater-element-i) |
 | [0525-contiguous-array](https://github.com/Namansharma644/https-github.com-Namansharma644-DSA/tree/master/0525-contiguous-array) |
 | [0540-single-element-in-a-sorted-array](https://github.com/Namansharma644/https-github.com-Namansharma644-DSA/tree/master/0540-single-element-in-a-sorted-array) |
@@ -243,6 +244,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0410-split-array-largest-sum](https://github.com/Namansharma644/https-github.com-Namansharma644-DSA/tree/master/0410-split-array-largest-sum) |
 | [0416-partition-equal-subset-sum](https://github.com/Namansharma644/https-github.com-Namansharma644-DSA/tree/master/0416-partition-equal-subset-sum) |
 | [0435-non-overlapping-intervals](https://github.com/Namansharma644/https-github.com-Namansharma644-DSA/tree/master/0435-non-overlapping-intervals) |
+| [0494-target-sum](https://github.com/Namansharma644/https-github.com-Namansharma644-DSA/tree/master/0494-target-sum) |
 | [0509-fibonacci-number](https://github.com/Namansharma644/https-github.com-Namansharma644-DSA/tree/master/0509-fibonacci-number) |
 | [0907-sum-of-subarray-minimums](https://github.com/Namansharma644/https-github.com-Namansharma644-DSA/tree/master/0907-sum-of-subarray-minimums) |
 | [0931-minimum-falling-path-sum](https://github.com/Namansharma644/https-github.com-Namansharma644-DSA/tree/master/0931-minimum-falling-path-sum) |
@@ -788,6 +790,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0257-binary-tree-paths](https://github.com/Namansharma644/https-github.com-Namansharma644-DSA/tree/master/0257-binary-tree-paths) |
+| [0494-target-sum](https://github.com/Namansharma644/https-github.com-Namansharma644-DSA/tree/master/0494-target-sum) |
 ## Binary Search Tree
 |  |
 | ------- |
@@ -912,10 +915,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0322-coin-change](https://github.com/Namansharma644/https-github.com-Namansharma644-DSA/tree/master/0322-coin-change) |
 | [0416-partition-equal-subset-sum](https://github.com/Namansharma644/https-github.com-Namansharma644-DSA/tree/master/0416-partition-equal-subset-sum) |
+| [0494-target-sum](https://github.com/Namansharma644/https-github.com-Namansharma644-DSA/tree/master/0494-target-sum) |
 ## 0-1 Knapsack
 |  |
 | ------- |
 | [0416-partition-equal-subset-sum](https://github.com/Namansharma644/https-github.com-Namansharma644-DSA/tree/master/0416-partition-equal-subset-sum) |
+| [0494-target-sum](https://github.com/Namansharma644/https-github.com-Namansharma644-DSA/tree/master/0494-target-sum) |
 ## Complete Knapsack
 |  |
 | ------- |
