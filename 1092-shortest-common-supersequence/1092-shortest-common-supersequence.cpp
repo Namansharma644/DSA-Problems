@@ -1,7 +1,7 @@
 class Solution {
 public:
-    string longestCommonSubsequence(string s, string t) {
-         int n=s.size();
+    string shortestCommonSupersequence(string s, string t) {
+       int n=s.size();
         int m=t.size();
         vector<vector<int>>dp(n+1,vector<int>(m+1,-1));
         
@@ -59,8 +59,5 @@ public:
         reverse(ans.begin(),ans.end());
 
         return ans;
-    }
-    string shortestCommonSupersequence(string str1, string str2) {
-        return longestCommonSubsequence(str1,str2);
     }
 };
