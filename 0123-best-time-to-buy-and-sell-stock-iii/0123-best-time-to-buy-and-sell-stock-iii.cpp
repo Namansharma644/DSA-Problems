@@ -1,31 +1,25 @@
 class Solution {
 public:
-    int maxProfit(vector<int>& prices) {
-        int n=prices.size();
-        vector<vector<int>> prev(2,vector<int>(3,0));
-        vector<vector<int>> curr(2,vector<int>(3,0));
+    int helper(int i,int transaction,vector<int>&prices,vector<vector<int>>&dp)
+    {
+        if(transaction==4) return 0;
+        if(i==prices.size()) return 0;
+        if(dp[i][transaction]!=-1) return dp[i][transaction];
 
-        for(int i=n-1; i>=0; i--)
+        int profit=0;
+        if(transaction%2==0)
         {
-            for(int buy=0; buy<=1; buy++)
-            {
-                for(int cap=1; cap<=2; cap++)
-                {
-                    int profit=0;
-                    if(buy)
-                    {
-                        profit=max(-prices[i]+prev[0][cap],prev[1][cap]);
-                    } 
-                    else
-                    {
-                        profit=max(prices[i]+prev[1][cap-1],prev[0][cap]);
-                    }
-
-                    curr[buy][cap]=profit;
-                }
-            }
-            prev=curr;
+            profit=max(-prices[i]+helper(i+1,transaction+1,prices,dp),helper(i+1,transaction,prices,dp));
         }
-        return prev[1][2];
+        else
+        {
+            profit=max(prices[i]+helper(i+1,transaction+1,prices,dp),helper(i+1,transaction,prices,dp));
+        }
+
+        return dp[i][transaction]=profit;
+    }
+    int maxProfit(vector<int>& prices) {
+      vector<vector<int>>dp(prices.size(),vector<int>(4,-1));
+      return helper(0,0,prices,dp);
     }
 };
