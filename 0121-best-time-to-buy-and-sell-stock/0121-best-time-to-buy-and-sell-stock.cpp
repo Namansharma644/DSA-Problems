@@ -3,7 +3,7 @@ public:
     int maxProfit(vector<int>& prices) {
         int n=prices.size();
         int bestBuy=prices[0];
-        int maxProfit=INT_MIN;
+        int maxProfit=0;
 
         for(int i=1; i<n; i++)
         {
@@ -14,6 +14,6 @@ public:
             bestBuy=min(bestBuy,prices[i]);
         }
 
-        return maxProfit==INT_MIN ? 0 : maxProfit;
+        return maxProfit;
     }
 };
