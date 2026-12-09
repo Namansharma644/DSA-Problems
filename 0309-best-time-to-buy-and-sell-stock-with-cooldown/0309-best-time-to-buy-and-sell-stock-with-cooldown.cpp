@@ -2,7 +2,7 @@ class Solution {
 public:
     int helper(int i,int buy,vector<int>&prices,vector<vector<int>>&dp)
     {
-        if(i>=prices.size()) return 0;
+        if(i==prices.size() || i==prices.size()+1) return 0;
         if(dp[i][buy]!=-1) return dp[i][buy];
 
         int profit=0;
