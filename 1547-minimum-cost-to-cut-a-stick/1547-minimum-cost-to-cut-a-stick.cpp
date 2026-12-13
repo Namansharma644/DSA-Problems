@@ -19,7 +19,7 @@ public:
         cuts.push_back(n);
         int c=cuts.size();
         sort(cuts.begin(),cuts.end());
-        vector<vector<int>>dp(c+1,vector<int>(c+1,-1));
+        vector<vector<int>>dp(c,vector<int>(c,-1));
         return helper(1,c-2,cuts,dp);
     }
 };
