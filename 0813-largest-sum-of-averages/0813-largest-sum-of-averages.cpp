@@ -36,7 +36,31 @@ public:
     }
     double largestSumOfAverages(vector<int>& nums, int k) {
         int n=nums.size();
-        vector<vector<double>>dp(n,vector<double>(k+1,-1));
-        return helper(0,k,nums,dp);
+        vector<vector<double>>dp(n+1,vector<double>(k+1,0));
+
+        for(int i=0; i<n; i++)
+        {
+            dp[i][1]= sum(i, n-1, nums) / (n-i);
+        }
+
+        for(int i=n-1; i>=0; i--)
+        {
+            for(int j=2; j<=k; j++)
+            {
+                double maxi=INT_MIN;
+                double len=0;
+
+                for(int f=i; f<n; f++)
+                {
+                    len++;
+                    double cost=sum(i,f,nums)/len+dp[f+1][j-1];
+                    maxi=max(maxi,cost);
+                }
+
+                dp[i][j]=maxi;
+            }
+        }
+
+        return dp[0][k];
     }
 };
