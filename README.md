@@ -99,6 +99,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1046-last-stone-weight](https://github.com/Namansharma644/https-github.com-Namansharma644-DSA/tree/master/1046-last-stone-weight) |
 | [1048-longest-string-chain](https://github.com/Namansharma644/https-github.com-Namansharma644-DSA/tree/master/1048-longest-string-chain) |
 | [1074-number-of-submatrices-that-sum-to-target](https://github.com/Namansharma644/https-github.com-Namansharma644-DSA/tree/master/1074-number-of-submatrices-that-sum-to-target) |
+| [1105-filling-bookcase-shelves](https://github.com/Namansharma644/https-github.com-Namansharma644-DSA/tree/master/1105-filling-bookcase-shelves) |
 | [1207-unique-number-of-occurrences](https://github.com/Namansharma644/https-github.com-Namansharma644-DSA/tree/master/1207-unique-number-of-occurrences) |
 | [1248-count-number-of-nice-subarrays](https://github.com/Namansharma644/https-github.com-Namansharma644-DSA/tree/master/1248-count-number-of-nice-subarrays) |
 | [1260-shift-2d-grid](https://github.com/Namansharma644/https-github.com-Namansharma644-DSA/tree/master/1260-shift-2d-grid) |
@@ -284,6 +285,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1043-partition-array-for-maximum-sum](https://github.com/Namansharma644/https-github.com-Namansharma644-DSA/tree/master/1043-partition-array-for-maximum-sum) |
 | [1048-longest-string-chain](https://github.com/Namansharma644/https-github.com-Namansharma644-DSA/tree/master/1048-longest-string-chain) |
 | [1092-shortest-common-supersequence](https://github.com/Namansharma644/https-github.com-Namansharma644-DSA/tree/master/1092-shortest-common-supersequence) |
+| [1105-filling-bookcase-shelves](https://github.com/Namansharma644/https-github.com-Namansharma644-DSA/tree/master/1105-filling-bookcase-shelves) |
 | [1143-longest-common-subsequence](https://github.com/Namansharma644/https-github.com-Namansharma644-DSA/tree/master/1143-longest-common-subsequence) |
 | [1334-find-the-city-with-the-smallest-number-of-neighbors-at-a-threshold-distance](https://github.com/Namansharma644/https-github.com-Namansharma644-DSA/tree/master/1334-find-the-city-with-the-smallest-number-of-neighbors-at-a-threshold-distance) |
 | [1463-cherry-pickup-ii](https://github.com/Namansharma644/https-github.com-Namansharma644-DSA/tree/master/1463-cherry-pickup-ii) |
