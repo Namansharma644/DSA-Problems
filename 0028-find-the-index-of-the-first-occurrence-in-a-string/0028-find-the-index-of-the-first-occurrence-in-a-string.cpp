@@ -1,44 +1,40 @@
 class Solution {
 public:
-    void constructLSP(vector<int>&LSP,string &needle)
+    void computeLPS(string &needle,vector<int>&LPS)
     {
+        int m=needle.size();
         int i=1;
         int length=0;
-        LSP[0]=0;
+        LPS[0]=0;
 
-        while(i<needle.size())
+        while(i<m)
         {
-            if(needle[i]==needle[length])
-            {
-                length++;
-                LSP[i]=length;
+           if(needle[i]==needle[length])
+           {
+              length++;
+              LPS[i]=length;
+              i++;
+           }
+           else
+           {
+             if(length!=0)
+             {
+                length=LPS[length-1];
+             }
+             else
+             {
+                LPS[i]=0;
                 i++;
-            }
-            else
-            {
-                if(length!=0)
-                {
-                   length=LSP[length-1];
-                }
-                else
-                {
-                    length=0;
-                    LSP[i]=0;
-                    i++;
-                }
-            }
+             }
+           }
         }
     }
-
     int strStr(string haystack, string needle) {
         int n=haystack.size();
         int m=needle.size();
 
-        if(m>n) return -1;
-
-        vector<int>LSP(m,0);
-        constructLSP(LSP,needle);
-
+        vector<int>LPS(m,0);
+        computeLPS(needle,LPS);
         int i=0;
         int j=0;
 
@@ -58,7 +54,7 @@ public:
             {
                 if(j!=0)
                 {
-                    j=LSP[j-1];
+                    j=LPS[j-1];
                 }
                 else
                 {
