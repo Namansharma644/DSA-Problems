@@ -13,9 +13,12 @@ public:
 
             prefix*=nums[i];
             sufix*=nums[n-i-1];
-            
-            maxProd=max(maxProd,max(sufix,prefix));
+
+            maxProd=max(maxProd,max(prefix,sufix));
         }
+
+        if(maxProd==INT_MIN) return 0;
+
         return maxProd;
     }
 };
